@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}About Us{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="text-center">
+        <h1 class="mb-4">About Our Store</h1>
+        <p class="lead">
+           <br>
+            Welcome to our platform! We are a new online store dedicated to bringing you the latest electronics and accessories with ease and convenience.
+
+At our core, we believe in trust, transparency, and customer satisfaction. Before gaining full access to our website, every new user must sign up, and we will verify your account to ensure a secure shopping experience.
+
+We operate entirely online, making it simple for you to browse, select, and order your favorite products from the comfort of your home. All purchases are made on a Cash on Delivery (COD) basis, so you can pay only when your order arrives.
+
+Your satisfaction is our priority. That’s why we offer a money-back guarantee on returns. If you ever wish to return a product, simply provide the receipt we issue with your purchase, and we will make sure you are reimbursed.
+
+Our goal is to provide a safe, convenient, and reliable shopping experience for everyone. Thank you for trusting us with your electronics and accessories needs — we look forward to serving you!
+        </p>
+     
+        <img src="{{ url_for('static', filename='images/about.jpg') }}" alt="About Us" class="img-fluid rounded mt-4">
+    </div>
+</div>
+{% endblock %}
